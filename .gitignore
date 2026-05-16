@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Local app data
+data/
+
+# Local logs
+streamlit*.log
+
+# Private project planning / notes
+plan.md
+
+# Local secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local media and generated artifacts
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
